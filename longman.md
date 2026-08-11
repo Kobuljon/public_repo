@@ -1,0 +1,1 @@
+https://apps.apple.com/uz/app/longman-dictionary-of-english/id597492646
